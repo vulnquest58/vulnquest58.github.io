@@ -202,5 +202,5 @@ Submission response:
 - Rue Saint-Vincent plaque: `https://commons.wikimedia.org/wiki/File:Plaque_Rue_Saint_Vincent_-_Paris_XVIII_(FR75)_-_2021-08-03_-_1.jpg`
 - Rue du Mont-Cenis plaque: `https://commons.wikimedia.org/wiki/File:Plaque_Rue_Mont_Cenis_-_Paris_XVIII_(FR75)_-_2024-08-04_-_1.jpg`
 - OpenStreetMap location: `https://www.openstreetmap.org/#map=19/48.8882/2.3418`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/077-Rue-Saint-Vincent)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

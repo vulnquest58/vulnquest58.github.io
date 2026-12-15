@@ -159,5 +159,5 @@ HMV{GataCattana}
 - Download: `https://downloads.hackmyvm.eu/challenges/003.zip`
 - Gata Cattana (Wikipedia, es): `https://es.wikipedia.org/wiki/Gata_Cattana`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/003-GataCattana)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

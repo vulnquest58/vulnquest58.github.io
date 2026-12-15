@@ -157,5 +157,5 @@ HMV{gifarefun}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/032`
 - Download: `https://downloads.hackmyvm.eu/challenges/032.zip`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Misc/032-Animated-GIF-Text)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Misc / Programming writeups]({{ '/ctf/challenges/misc/' | relative_url }})

@@ -236,5 +236,5 @@ performed here:
 - Mirrored third-party reference: `[private evidence archive]`
   (documents the `isEven(R+G+B)` rendering that recovers the text)
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/064-Play-With-Pixels)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

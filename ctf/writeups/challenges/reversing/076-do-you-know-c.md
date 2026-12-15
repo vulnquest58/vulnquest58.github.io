@@ -348,5 +348,5 @@ local binary verification instead of pretending a fresh submission succeeded.
 - Download: `https://downloads.hackmyvm.eu/challenges/076.zip`
 - glibc `random()` implementation:
   `https://sourceware.org/git/?p=glibc.git;a=blob;f=stdlib/random_r.c`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Rev/076-Do-You-Know-C)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Reverse Engineering writeups]({{ '/ctf/challenges/reversing/' | relative_url }})

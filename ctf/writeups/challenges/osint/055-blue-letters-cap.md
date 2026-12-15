@@ -178,5 +178,5 @@ HMV{CAP}
 - Map at the coordinates: `https://maps.google.com/?q=-8.068333,-34.874722`
 - CyberChef: `https://gchq.github.io/CyberChef/`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/055-Blue-Letters-CAP)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

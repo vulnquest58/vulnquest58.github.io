@@ -141,5 +141,5 @@ hmv{sasviyalin}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/006`
 - DNS-over-HTTPS resolver query: `https://dns.google/query?name=hackmyvm.eu&type=TXT`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/006-DNS-TXT-Flag)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

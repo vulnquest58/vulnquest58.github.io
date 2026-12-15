@@ -147,5 +147,5 @@ HMV{4noth3r_C1pher}
 - Local method reference: `[private evidence archive]`
   (section 051)
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/051-Twin-Hex-Cipher)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

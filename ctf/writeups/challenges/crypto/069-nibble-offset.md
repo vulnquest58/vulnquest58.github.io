@@ -154,5 +154,5 @@ HM@HACK@
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/069`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/069-Nibble-Offset)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

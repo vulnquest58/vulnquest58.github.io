@@ -206,5 +206,5 @@ Submission response:
 - Download: `https://downloads.hackmyvm.eu/challenges/071.zip`
 - Plaintext source: `https://en.wikipedia.org/wiki/Anonymous_(hacker_group)`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/071-Anonymous)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

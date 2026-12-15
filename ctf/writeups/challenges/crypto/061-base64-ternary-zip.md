@@ -164,5 +164,5 @@ HMV{RPJ7_1_H0P3_Y0U_Cr4CK3D_17}
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/061`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/061-Base64-Ternary-Zip)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

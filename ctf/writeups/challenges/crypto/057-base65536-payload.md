@@ -167,5 +167,5 @@ HMV{where_have_you_been_rpj7_:)}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/057`
 - Base65536 reference implementation: `https://github.com/qntm/base65536`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/057-Base65536-Payload)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

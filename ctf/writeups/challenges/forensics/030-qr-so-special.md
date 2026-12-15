@@ -189,5 +189,5 @@ again by the bundled stdlib-only solver, which reproduces the exact string
 - Download: `https://downloads.hackmyvm.eu/challenges/030.zip`
 - GIMP-style repair approach confirmed against public walkthroughs of
   HackMyVM 030.
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/030-QR-So-Special)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

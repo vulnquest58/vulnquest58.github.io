@@ -136,5 +136,5 @@ HMV{fastredirect}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/024`
 - Target (retired): `http://momo.hackmyvm.eu/XXXll3ng324`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Web/024-Fast-Redirect)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Web Exploitation writeups]({{ '/ctf/challenges/web/' | relative_url }})

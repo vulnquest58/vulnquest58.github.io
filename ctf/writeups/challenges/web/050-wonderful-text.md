@@ -145,5 +145,5 @@ HMV{wonderfulltext}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/050`
 - Target (retired): `http://momo.hackmyvm.eu/0r1g04szt0p/`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Web/050-Wonderful-Text)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Web Exploitation writeups]({{ '/ctf/challenges/web/' | relative_url }})

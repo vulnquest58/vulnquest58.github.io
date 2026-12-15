@@ -140,5 +140,5 @@ FLAG{D3c1ph3r1ng_1s_fun}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/089`
 - Reference: `[private evidence archive]` (section 089)
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/089-Base64-Hex-Reverse)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

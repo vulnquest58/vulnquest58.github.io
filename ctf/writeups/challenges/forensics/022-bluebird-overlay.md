@@ -181,5 +181,5 @@ HMV{BLUEBIRD}
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/022`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/022-Bluebird-Overlay)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

@@ -127,5 +127,5 @@ HMV{infrontofme}
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/009`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Web/009-In-Front-Of-Me)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Web Exploitation writeups]({{ '/ctf/challenges/web/' | relative_url }})

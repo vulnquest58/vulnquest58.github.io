@@ -135,5 +135,5 @@ HMV{postpostpost}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/018`
 - Target (retired): `http://momo.hackmyvm.eu/ZiP004JfyGh/`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Web/018-Post-Post-Post)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Web Exploitation writeups]({{ '/ctf/challenges/web/' | relative_url }})

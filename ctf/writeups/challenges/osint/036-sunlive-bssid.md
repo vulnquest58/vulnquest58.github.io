@@ -152,5 +152,5 @@ HMV{00:3A:9A:7B:5F:40}
 - Download: `https://downloads.hackmyvm.eu/challenges/036.zip`
 - WiGLE wireless database: `https://wigle.net`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/036-Sunlive-BSSID)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

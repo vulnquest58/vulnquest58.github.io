@@ -131,4 +131,4 @@ or group transition was not recovered.
 *Assessment and documentation by vulnquest58. Status: partial; 50/50 visible
 flags and 8 hidden flags.*
 
-- [Source writeup and evidence notes](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Labs/Venus)
+- Source writeup and evidence notes: private repository (available on request)

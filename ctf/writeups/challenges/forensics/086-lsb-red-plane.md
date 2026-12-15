@@ -154,5 +154,5 @@ HMV{I7_w45_3a5y_R1GH7}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/086`
 - Download: `https://downloads.hackmyvm.eu/challenges/086.zip`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/086-LSB-Red-Plane)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

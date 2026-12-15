@@ -148,5 +148,5 @@ HMV{MYKEY}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/033`
 - Download: `https://downloads.hackmyvm.eu/challenges/033.zip`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Misc/033-WEP-Key-Recovery)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Misc / Programming writeups]({{ '/ctf/challenges/misc/' | relative_url }})

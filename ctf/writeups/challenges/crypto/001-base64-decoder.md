@@ -124,5 +124,5 @@ hmv{base64decoder}
 - Raw challenge page: `[private evidence archive]`
 - Local flag record: `[private evidence archive]`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/001-Base64-Decoder)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

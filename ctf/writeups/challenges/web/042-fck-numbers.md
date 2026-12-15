@@ -140,5 +140,5 @@ HMV{fcknumbers}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/042`
 - Target (retired): `http://momo.hackmyvm.eu/n1lsfr4hm/`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Web/042-Fck-Numbers)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Web Exploitation writeups]({{ '/ctf/challenges/web/' | relative_url }})

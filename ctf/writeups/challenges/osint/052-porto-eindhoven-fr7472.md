@@ -212,5 +212,5 @@ HVM{Porto-OPO-Eindhoven-EIN-FR7472}
 - Dante, Inferno XXI (Wikisource): `https://it.wikisource.org/wiki/Inferno_-_Canto_XXI`
 - Malbolge (Try It Online): `https://tio.run/#malbolge`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/052-Porto-Eindhoven-FR7472)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

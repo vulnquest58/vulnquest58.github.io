@@ -165,5 +165,5 @@ HMV{1_l0v3_c0d3_128}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/062`
 - Code 128 specification: ISO/IEC 15417
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/062-Boarding-Pass-Barcode)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

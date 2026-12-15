@@ -126,5 +126,5 @@ hmv{myflagiseasy}
 - Raw challenge page: `[private evidence archive]`
 - Local flag record: `[private evidence archive]`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/004-Hex-Encoded-Flag)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

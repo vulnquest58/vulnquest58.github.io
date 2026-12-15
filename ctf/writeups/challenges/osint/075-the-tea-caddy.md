@@ -156,5 +156,5 @@ HMV{The_Tea_Caddy}
 - Download: `https://downloads.hackmyvm.eu/challenges/075.zip`
 - Depositphotos source image: `https://depositphotos.com/home.html?qview=13245599`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/075-The-Tea-Caddy)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

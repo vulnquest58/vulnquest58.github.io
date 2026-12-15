@@ -217,5 +217,5 @@ performed here:
 - Mirrored third-party reference: `[private evidence archive]`
   (documents the `letmein` password and the SNOW approach)
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/063-Snow-Whitespace)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

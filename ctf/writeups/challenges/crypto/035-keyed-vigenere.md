@@ -163,5 +163,5 @@ HMV{h0w_d0_y0u_g37_th15}
 - Local method reference: `[private evidence archive]`
   (section 035)
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/035-Keyed-Vigenere)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

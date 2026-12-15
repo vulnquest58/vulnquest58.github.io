@@ -135,5 +135,5 @@ HMV{flaginmyheader}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/027`
 - Target (retired): `http://momo.hackmyvm.eu/t0r1k34s3/`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Web/027-Flag-In-My-Header)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Web Exploitation writeups]({{ '/ctf/challenges/web/' | relative_url }})

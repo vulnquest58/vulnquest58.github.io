@@ -179,5 +179,5 @@ HMV{P84444}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/021`
 - Challenge archive: `https://downloads.hackmyvm.eu/challenges/021.zip`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Rev/021-Password-Check)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Reverse Engineering writeups]({{ '/ctf/challenges/reversing/' | relative_url }})

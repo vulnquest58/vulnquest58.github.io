@@ -158,5 +158,5 @@ HMV{58.967463,18.316396}
 - OpenStreetMap at the coordinates:
   `https://www.openstreetmap.org/#map=13/58.967463/18.316396`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/037-Stockholm-Archipelago)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

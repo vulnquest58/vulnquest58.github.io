@@ -143,5 +143,5 @@ HMV{engraving_a_trophy_for_kerszi}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/060`
 - Download: `https://downloads.hackmyvm.eu/challenges/060.zip`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Misc/060-GCode-Engraving)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Misc / Programming writeups]({{ '/ctf/challenges/misc/' | relative_url }})

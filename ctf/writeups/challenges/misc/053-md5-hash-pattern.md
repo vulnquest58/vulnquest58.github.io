@@ -143,5 +143,5 @@ HMV{1lordp4}
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/053`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Misc/053-MD5-Hash-Pattern)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Misc / Programming writeups]({{ '/ctf/challenges/misc/' | relative_url }})

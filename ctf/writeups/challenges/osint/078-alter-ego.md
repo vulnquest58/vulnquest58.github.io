@@ -160,5 +160,5 @@ Submission response:
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/078`
 - LinkedIn profile: `https://www.linkedin.com/in/alter-ego-003280321`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/078-Alter-Ego)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

@@ -194,5 +194,5 @@ Submission response (recorded while the platform session was authenticated):
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/002`
 - Target (offline): `http://momo.hackmyvm.eu/ch4ll3ng3002/`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Web/002-Isthis-the-Password)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Web Exploitation writeups]({{ '/ctf/challenges/web/' | relative_url }})

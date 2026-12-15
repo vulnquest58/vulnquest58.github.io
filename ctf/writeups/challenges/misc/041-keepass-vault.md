@@ -143,5 +143,5 @@ HMV{EasyPeasyMoney}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/041`
 - Download: `https://downloads.hackmyvm.eu/challenges/041.zip`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Misc/041-KeePass-Vault)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Misc / Programming writeups]({{ '/ctf/challenges/misc/' | relative_url }})

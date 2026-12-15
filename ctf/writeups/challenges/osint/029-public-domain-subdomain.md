@@ -142,5 +142,5 @@ HMV{publicd0main}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/029`
 - crt.sh query for the domain: `https://crt.sh/?q=hackmyvm.eu`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/029-Public-Domain-Subdomain)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

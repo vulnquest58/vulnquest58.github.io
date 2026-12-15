@@ -163,5 +163,5 @@ HMV{F0r3N51C_3xP3rT_1N_7H3_R00M}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/085`
 - Download: `https://downloads.hackmyvm.eu/challenges/085.zip`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/085-Nested-Archive)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

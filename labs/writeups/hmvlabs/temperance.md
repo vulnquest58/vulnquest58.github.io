@@ -348,4 +348,4 @@ interaction.
 
 *Assessment and documentation by vulnquest58. Result: 33/33 levels complete.*
 
-- [Source writeup and evidence notes](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Labs/Temperance)
+- Source writeup and evidence notes: private repository (available on request)

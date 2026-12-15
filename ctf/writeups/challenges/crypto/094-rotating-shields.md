@@ -226,5 +226,5 @@ Submission response:
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/094`
 - Download: `https://downloads.hackmyvm.eu/challenges/094.zip`
 - Reference writeup: `https://github.com/7r1UMPHK/7r1UMPHK.github.io/issues/280`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/094-Rotating-Shields)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

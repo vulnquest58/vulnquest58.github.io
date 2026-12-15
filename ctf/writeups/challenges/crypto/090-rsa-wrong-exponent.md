@@ -181,5 +181,5 @@ next_time_make_sure_to_choose_the_appropriate_e_788403071518
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/090`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/090-RSA-Wrong-Exponent)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

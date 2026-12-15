@@ -158,5 +158,5 @@ HMV{ancienttimes1880}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/083`
 - Download: `https://downloads.hackmyvm.eu/challenges/083.zip`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Misc/083-Hexdump-PNG)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Misc / Programming writeups]({{ '/ctf/challenges/misc/' | relative_url }})

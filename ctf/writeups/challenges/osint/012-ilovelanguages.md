@@ -157,5 +157,5 @@ HMV{ILOVELANGUAGES}
 - Download: `https://downloads.hackmyvm.eu/challenges/012.zip`
 - Whisper (speech recognition): `https://github.com/openai/whisper`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/012-ILoveLanguages)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

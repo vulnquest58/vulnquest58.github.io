@@ -159,5 +159,5 @@ environment.
 - Download: `https://downloads.hackmyvm.eu/challenges/038.zip`
 - Public writeup approach (Audacity slowdown followed by speech recognition)
   confirmed against the mirrored third-party reference for challenge 038.
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/038-Slowed-Speech)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

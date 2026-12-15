@@ -153,5 +153,5 @@ Submission response: `[+] CORRECT USER FLAG`.
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/073`
 - Download: `https://downloads.hackmyvm.eu/challenges/073.zip`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/073-Corgi)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

@@ -139,5 +139,5 @@ HMV{youareawelcome}
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/020`
 - Target (retired): `http://momo.hackmyvm.eu/li0nsg3l9vhhe/`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Web/020-Referer-Welcome)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Web Exploitation writeups]({{ '/ctf/challenges/web/' | relative_url }})

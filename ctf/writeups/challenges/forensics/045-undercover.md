@@ -190,5 +190,5 @@ carry no data.
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/045`
 - Download: `https://downloads.hackmyvm.eu/challenges/045.zip`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/045-Undercover)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

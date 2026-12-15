@@ -147,5 +147,5 @@ HMV{turkey}
 - Download: `https://downloads.hackmyvm.eu/challenges/026.zip`
 - CerModern: `https://cermodern.org`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/OSINT/026-CerModern-Ankara)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM OSINT writeups]({{ '/ctf/challenges/osint/' | relative_url }})

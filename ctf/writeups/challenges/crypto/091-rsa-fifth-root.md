@@ -161,5 +161,5 @@ HMV{wake_up_its_not_about_e_this_time_the_matrix_has_you_ESAWI26}
 
 - HackMyVM challenge page: `https://hackmyvm.eu/challenge/091`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/091-RSA-Fifth-Root)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})

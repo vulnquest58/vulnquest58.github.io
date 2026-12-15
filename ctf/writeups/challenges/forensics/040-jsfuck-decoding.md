@@ -182,5 +182,5 @@ not a general JSFuck decoder.
 - Public writeup approach (JSFuck online decoder yielding
   `alert("HMV{jslovesxss}")`) confirmed against the mirrored third-party
   reference for challenge 040.
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Stego/040-JSFuck-Decoding)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Steganography / Forensics writeups]({{ '/ctf/challenges/forensics/' | relative_url }})

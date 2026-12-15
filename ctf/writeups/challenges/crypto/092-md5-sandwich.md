@@ -180,5 +180,5 @@ Submission response:
 - Reverse-MD5 lookup:
   `https://md5.gromweb.com/?md5=cc2bece42ddd099c9baf4b6caa5dcd0c`
 - Category index: `[private evidence archive]`
-- [Source writeup and solver tooling](https://github.com/vulnquest58/Writeups_Vulnquest/tree/main/HMV/Challenges/Crypto/092-MD5-Sandwich)
+- Source writeup and solver tooling: private repository (available on request)
 - Browse all [HackMyVM Cryptography writeups]({{ '/ctf/challenges/crypto/' | relative_url }})
