@@ -5,7 +5,7 @@ subtitle: "Complete walkthrough detailing reconnaissance, foothold, and privileg
 permalink: /ctf/writeups/hackmyvm/hiden/
 platform: hackmyvm
 machine_name: "Hiden"
-difficulty: Hard
+difficulty: Easy
 os: Linux
 ---
 
@@ -20,7 +20,7 @@ os: Linux
         <span style="font-size: 0.85rem; color: var(--text-secondary);">Linux</span>
       </div>
     </div>
-    <span class="hmv-diff-badge hard">HARD</span>
+    <span class="hmv-diff-badge easy">EASY</span>
   </div>
 
   <div class="hmv-meta-row" style="grid-template-columns: repeat(4, 1fr);">
@@ -34,7 +34,7 @@ os: Linux
     </div>
     <div class="hmv-meta-col">
       <span class="hmv-meta-label">Difficulty</span>
-      <span class="hmv-meta-val">Hard</span>
+      <span class="hmv-meta-val">Easy</span>
     </div>
     <div class="hmv-meta-col">
       <span class="hmv-meta-label">IP Address</span>
