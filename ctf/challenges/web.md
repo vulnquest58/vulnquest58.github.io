@@ -7,6 +7,7 @@ permalink: /ctf/challenges/web/
 <p class="page-lead">Web exploitation writeups from Google CTF, HTB Cyber Apocalypse, DEF CON, NahamCon, picoCTF, and more. Organized by year and event.</p>
 <div class="challenge-year-nav">
 <button class="mf-btn active" data-filter="all">All Years</button>
+<button class="mf-btn" data-filter="hmv">HackMyVM</button>
 <button class="mf-btn" data-filter="2025">2025</button>
 <button class="mf-btn" data-filter="2024">2024</button>
 <button class="mf-btn" data-filter="2023">2023</button>
@@ -198,3 +199,139 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
 </script>
+
+---
+
+<!-- hmv-section -->
+## HackMyVM Challenges
+
+<p class="page-lead">Solved <strong>HackMyVM</strong> web exploitation challenge writeups, including the exact answer format, extraction steps, and the solver tooling retained in the source repository.</p>
+
+<div class="challenge-cards-list">
+<div class="challenge-card" data-event="hmv" data-year="hmv">
+<div class="cc-header">
+<div class="cc-title-area">
+<span class="cc-event-badge hmv">HackMyVM #002</span>
+<h4 class="cc-name">Isthis the Password</h4>
+</div>
+</div>
+<div class="cc-body">
+<p><strong>Category</strong>: Web Exploitation · <strong>Author</strong>: @sml · <strong>Status</strong>: Solved</p>
+<p class="cc-desc">Challenge 002 is a beginner web challenge hosted on the retired target momo.hackmyvm.eu.</p>
+<div class="cc-tags"><span>Isthis</span><span>Password</span></div>
+</div>
+<div class="cc-solution"><a class="cc-btn" href="{{ '/ctf/writeups/challenges/web/002-isthis-the-password/' | relative_url }}">Writeup →</a></div>
+</div>
+<div class="challenge-card" data-event="hmv" data-year="hmv">
+<div class="cc-header">
+<div class="cc-title-area">
+<span class="cc-event-badge hmv">HackMyVM #009</span>
+<h4 class="cc-name">In Front Of Me</h4>
+</div>
+</div>
+<div class="cc-body">
+<p><strong>Category</strong>: Web Exploitation · <strong>Author</strong>: @sml · <strong>Status</strong>: Solved</p>
+<p class="cc-desc">Challenge 009 is the purest form of a web leak: there is no separate target service, because the author left the flag inside the raw HTML of the challenge description itself: The flag is here.</p>
+<div class="cc-tags"><span>Front</span><span>Web Exploitation</span></div>
+</div>
+<div class="cc-solution"><a class="cc-btn" href="{{ '/ctf/writeups/challenges/web/009-in-front-of-me/' | relative_url }}">Writeup →</a></div>
+</div>
+<div class="challenge-card" data-event="hmv" data-year="hmv">
+<div class="cc-header">
+<div class="cc-title-area">
+<span class="cc-event-badge hmv">HackMyVM #014</span>
+<h4 class="cc-name">Robots TXT</h4>
+</div>
+</div>
+<div class="cc-body">
+<p><strong>Category</strong>: Web Exploitation · <strong>Author</strong>: @sml · <strong>Status</strong>: Solved</p>
+<p class="cc-desc">The description only says "Find the flag in the domain http://momo.hackmyvm.eu".</p>
+<div class="cc-tags"><span>Robots</span><span>TXT</span></div>
+</div>
+<div class="cc-solution"><a class="cc-btn" href="{{ '/ctf/writeups/challenges/web/014-robots-txt/' | relative_url }}">Writeup →</a></div>
+</div>
+<div class="challenge-card" data-event="hmv" data-year="hmv">
+<div class="cc-header">
+<div class="cc-title-area">
+<span class="cc-event-badge hmv">HackMyVM #018</span>
+<h4 class="cc-name">Post Post Post</h4>
+</div>
+</div>
+<div class="cc-body">
+<p><strong>Category</strong>: Web Exploitation · <strong>Author</strong>: @sml · <strong>Status</strong>: Solved</p>
+<p class="cc-desc">The challenge page is one directory with one sentence: Maybe the flag is in aaAxghuyrtlksd.php The named PHP endpoint behaves differently per HTTP method.</p>
+<div class="cc-tags"><span>Post</span><span>Web Exploitation</span></div>
+</div>
+<div class="cc-solution"><a class="cc-btn" href="{{ '/ctf/writeups/challenges/web/018-post-post-post/' | relative_url }}">Writeup →</a></div>
+</div>
+<div class="challenge-card" data-event="hmv" data-year="hmv">
+<div class="cc-header">
+<div class="cc-title-area">
+<span class="cc-event-badge hmv">HackMyVM #020</span>
+<h4 class="cc-name">Referer Welcome</h4>
+</div>
+</div>
+<div class="cc-body">
+<p><strong>Category</strong>: Web Exploitation · <strong>Author</strong>: @sml · <strong>Status</strong>: Solved</p>
+<p class="cc-desc">The page at /li0nsg3l9vhhe/ enforces a client-side origin check: a direct request is rejected with: You are not coming from https://nepcodex.com/ The gate is the Referer header, which the client fully controls.</p>
+<div class="cc-tags"><span>Referer</span><span>Welcome</span></div>
+</div>
+<div class="cc-solution"><a class="cc-btn" href="{{ '/ctf/writeups/challenges/web/020-referer-welcome/' | relative_url }}">Writeup →</a></div>
+</div>
+<div class="challenge-card" data-event="hmv" data-year="hmv">
+<div class="cc-header">
+<div class="cc-title-area">
+<span class="cc-event-badge hmv">HackMyVM #024</span>
+<h4 class="cc-name">Fast Redirect</h4>
+</div>
+</div>
+<div class="cc-body">
+<p><strong>Category</strong>: Web Exploitation · <strong>Author</strong>: @sml · <strong>Status</strong>: Solved</p>
+<p class="cc-desc">Requesting /XXXll3ng324 answers with a 301 that only appends the trailing slash.</p>
+<div class="cc-tags"><span>Fast</span><span>Redirect</span></div>
+</div>
+<div class="cc-solution"><a class="cc-btn" href="{{ '/ctf/writeups/challenges/web/024-fast-redirect/' | relative_url }}">Writeup →</a></div>
+</div>
+<div class="challenge-card" data-event="hmv" data-year="hmv">
+<div class="cc-header">
+<div class="cc-title-area">
+<span class="cc-event-badge hmv">HackMyVM #027</span>
+<h4 class="cc-name">Flag In My Header</h4>
+</div>
+</div>
+<div class="cc-body">
+<p><strong>Category</strong>: Web Exploitation · <strong>Author</strong>: @sml · <strong>Status</strong>: Solved</p>
+<p class="cc-desc">The page at /t0r1k34s3/ renders a single teasing question - "Where is my flag?" - while the answer rides in a non-standard response header: HTTP/1.1 200 OK Flag: HMV{flaginmyheader} ...</p>
+<div class="cc-tags"><span>Flag</span><span>Header</span></div>
+</div>
+<div class="cc-solution"><a class="cc-btn" href="{{ '/ctf/writeups/challenges/web/027-flag-in-my-header/' | relative_url }}">Writeup →</a></div>
+</div>
+<div class="challenge-card" data-event="hmv" data-year="hmv">
+<div class="cc-header">
+<div class="cc-title-area">
+<span class="cc-event-badge hmv">HackMyVM #042</span>
+<h4 class="cc-name">Fck Numbers</h4>
+</div>
+</div>
+<div class="cc-body">
+<p><strong>Category</strong>: Web Exploitation · <strong>Author</strong>: @sml · <strong>Status</strong>: Solved</p>
+<p class="cc-desc">/n1lsfr4hm/ is an index of "users" linked as index.php?user=N.</p>
+<div class="cc-tags"><span>Fck</span><span>Numbers</span></div>
+</div>
+<div class="cc-solution"><a class="cc-btn" href="{{ '/ctf/writeups/challenges/web/042-fck-numbers/' | relative_url }}">Writeup →</a></div>
+</div>
+<div class="challenge-card" data-event="hmv" data-year="hmv">
+<div class="cc-header">
+<div class="cc-title-area">
+<span class="cc-event-badge hmv">HackMyVM #050</span>
+<h4 class="cc-name">Wonderful Text</h4>
+</div>
+</div>
+<div class="cc-body">
+<p><strong>Category</strong>: Web Exploitation · <strong>Author</strong>: @tory11 · <strong>Status</strong>: Solved</p>
+<p class="cc-desc">The landing page at /0r1g04szt0p/ is deliberately minimal - "THIS LOOKS SO CLEAN!" - and loads one stylesheet, index.css.</p>
+<div class="cc-tags"><span>Wonderful</span><span>Text</span></div>
+</div>
+<div class="cc-solution"><a class="cc-btn" href="{{ '/ctf/writeups/challenges/web/050-wonderful-text/' | relative_url }}">Writeup →</a></div>
+</div>
+</div>

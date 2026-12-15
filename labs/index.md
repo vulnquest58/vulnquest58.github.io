@@ -57,6 +57,16 @@ Each lab is built using infrastructure-as-code principles (Vagrant, Docker, and 
   </div>
 
 
+  <!-- HackMyVM Labs -->
+  <div class="card">
+    <div class="card-icon">⚗️</div>
+    <h3 class="card-title">HackMyVM Labs</h3>
+    <p class="card-description">
+      Chapter-based HackMyVM labs: raw-socket protocol gauntlets and multi-stage escalation arenas with hidden-flag layers.
+    </p>
+    <a href="{{ '/labs/hmvlabs/' | relative_url }}" class="card-link">Explore HMVLabs →</a>
+  </div>
+
   <!-- DockerLabs -->
   <div class="card">
     <div class="card-icon">🐋</div>

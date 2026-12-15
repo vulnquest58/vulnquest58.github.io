@@ -7,6 +7,8 @@ permalink: /ctf/challenges/
 
 <p class="page-lead">Browse challenge writeups by category. Each category covers challenges from major global CTF events — Google CTF, DEF CON, picoCTF, HackTheBox CTF, and more — organized by year.</p>
 
+<p class="page-lead">The archive now also includes the <strong>82 solved HackMyVM challenges</strong> — Crypto, Web, OSINT, Misc, Stego, and Reversing — filed under each category below. Use the <strong>HackMyVM</strong> filter on any category page.</p>
+
 <div class="challenges-hub-grid">
 
   <a href="{{ '/ctf/challenges/web/' | relative_url }}" class="chub-card">

@@ -176,7 +176,7 @@ permalink: /
         <div class="stat-lbl">First User 🩸</div>
       </div>
       <div class="stat-card">
-        <div class="stat-val" style="background: linear-gradient(135deg, #a78bfa 0%, #7c4dff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">55</div>
+        <div class="stat-val" style="background: linear-gradient(135deg, #a78bfa 0%, #7c4dff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">137</div>
         <div class="stat-lbl">Challenges</div>
       </div>
       <div class="stat-card">

@@ -1456,6 +1456,7 @@ tr:hover {
 .cc-event-badge.defcon { background: rgba(0, 217, 255, 0.1); color: #00d9ff; border: 1px solid rgba(0, 217, 255, 0.2); }
 .cc-event-badge.pico { background: rgba(124, 58, 237, 0.1); color: #7c3aed; border: 1px solid rgba(124, 58, 237, 0.2); }
 .cc-event-badge.generic { background: rgba(255, 255, 255, 0.05); color: var(--text-secondary); border: 1px solid rgba(255, 255, 255, 0.1); }
+.cc-event-badge.hmv { background: rgba(249, 115, 22, 0.1); color: #f97316; border: 1px solid rgba(249, 115, 22, 0.2); }
 
 .cc-name {
   font-size: 1.25rem;
@@ -1630,7 +1631,8 @@ tr:hover {
   font-size: 0.85rem;
   border: 1px solid rgba(0, 255, 102, 0.1);
 }
-
+
+
 /* === Hack The Box Info Card Styling === */
 .htb-info-card {
   background: #0d1117;
