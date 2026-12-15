@@ -429,6 +429,11 @@ permalink: /ctf/platforms/hackmyvm/
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by noname - Initial foothold &amp; local privilege escalation</span></div>
     <div class="mc-right"><span class="mc-diff easy">Easy</span><a href="{{ '/ctf/writeups/hackmyvm/hidden/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
+  <div class="machine-card" data-os="linux" data-diff="hard">
+    <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Hiden</h4><span class="mc-ip">DHCP</span></div></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by M0rPH3U5 - PackageKit CVE-2026-41651 (Pack2TheRoot) race to root</span></div>
+    <div class="mc-right"><span class="mc-diff hard">Hard</span><a href="{{ '/ctf/writeups/hackmyvm/hiden/' | relative_url }}" class="mc-btn">Writeup →</a></div>
+  </div>
   <div class="machine-card" data-os="linux" data-diff="easy">
     <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">hommie</h4><span class="mc-ip">DHCP</span></div></div>
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by sml - Initial foothold &amp; local privilege escalation</span></div>
