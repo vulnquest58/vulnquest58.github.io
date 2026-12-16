@@ -310,6 +310,11 @@ permalink: /ctf/platforms/hackmyvm/
     <div class="mc-right"><span class="mc-diff easy">Easy</span><a href="{{ '/ctf/writeups/hackmyvm/economists/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
   <div class="machine-card" data-os="linux" data-diff="easy">
+    <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Encrypt</h4><span class="mc-ip">DHCP</span></div></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by M0rPH3U5 - Initial foothold &amp; local privilege escalation</span></div>
+    <div class="mc-right"><span class="mc-diff easy">Easy</span><a href="{{ '/ctf/writeups/hackmyvm/encrypt/' | relative_url }}" class="mc-btn">Writeup →</a></div>
+  </div>
+  <div class="machine-card" data-os="linux" data-diff="easy">
     <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Ephemeral3</h4><span class="mc-ip">DHCP</span></div></div>
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by Proxy - Initial foothold &amp; local privilege escalation</span></div>
     <div class="mc-right"><span class="mc-diff easy">Easy</span><a href="{{ '/ctf/writeups/hackmyvm/ephemeral3/' | relative_url }}" class="mc-btn">Writeup →</a></div>
