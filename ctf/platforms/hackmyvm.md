@@ -1630,6 +1630,11 @@ permalink: /ctf/platforms/hackmyvm/
     <div class="mc-right"><span class="mc-diff hard">Hard</span><a href="{{ '/ctf/writeups/hackmyvm/birthday/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
   <div class="machine-card" data-os="linux" data-diff="hard">
+    <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Bitb</h4><span class="mc-ip">DHCP</span></div></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by eMVee - BitB credential theft, Artifactory webshell &amp; /proc namespace root</span></div>
+    <div class="mc-right"><span class="mc-diff hard">Hard</span><a href="{{ '/ctf/writeups/hackmyvm/bitb/' | relative_url }}" class="mc-btn">Writeup →</a></div>
+  </div>
+  <div class="machine-card" data-os="linux" data-diff="hard">
     <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">BlackWidow</h4><span class="mc-ip">DHCP</span></div></div>
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by 0xJin - Initial foothold &amp; local privilege escalation</span></div>
     <div class="mc-right"><span class="mc-diff hard">Hard</span><a href="{{ '/ctf/writeups/hackmyvm/blackwidow/' | relative_url }}" class="mc-btn">Writeup →</a></div>
