@@ -430,29 +430,6 @@ Both flags were recovered as exact target bytes with trailing LF.
 
 ---
 
-## Comparison With Reviewed Public Writeups
-
-| Reference | Drupalgeddon2 | `/opt/task.sh` cron root | PwnKit root route | `user.module` flood-control diff |
-|-----------|---------------|--------------------------|-------------------|----------------------------------|
-| [nvru](https://nvru.github.io/walkthrough/hmv/chinese/) | Yes | Yes | Not mentioned | Not mentioned |
-| [BeeHack](https://www.beehack.com/walkthrough/hackmyvm/chinese) | Yes | Yes | Not mentioned | Not mentioned |
-| [bobbysmiles](https://writeups.bobbysmiles.xyz/#/chinese_hmv) | Not reviewed | Not reviewed | Not reviewed | Not reviewed |
-| [azkbrqlna](https://azkbrqlna.tech/writes/?platform=hackmyvm&level=hackmyvm-chinese) | Not reviewed | Not reviewed | Not reviewed | Not reviewed |
-
-The nvru and BeeHack walkthroughs both document Drupalgeddon2 and the
-world-writable cron script. BeeHack also covers the database credentials and
-cracking the Drupal account hash. Neither rendered page mentions PwnKit or the
-target's custom `user.module` edit. The bobbysmiles and azkbrqlna sites are
-JavaScript single-page applications whose rendered content was not accessible
-in this analysis, so they are marked as not reviewed rather than assumed to
-omit anything.
-
-The companion repository already documents a PwnKit proof for `Chinese2`, so
-the novelty claim here is deliberately scoped: these findings were not found
-in the reviewed public writeups for **Chinese**. No global-first claim is made.
-
----
-
 ## Cleanup and Retention Notes
 
 - All manual and solver-created PwnKit files under `/tmp` were removed,
