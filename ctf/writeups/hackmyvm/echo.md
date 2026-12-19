@@ -244,7 +244,7 @@ uid=1001(clara) gid=1002(clara) groups=1002(clara),1001(devs)
 `/home/clara/user.txt` is 38 bytes including the trailing LF:
 
 ```text
-HMV{HMV{7e3a91c4b2d840f6a1e582c39d04b6a8}}
+HMV{7e3a91c4b2d840f6a1e582c39d04b6a8}
 ```
 
 Its SHA-256 is
@@ -348,7 +348,7 @@ The output includes `__ECHO_SHADOW_UID__=0`. `/root/root.txt` is 38 bytes
 including the trailing LF:
 
 ```text
-HMV{HMV{5c1b82e9f403d7a86b2914c03e87d19f}}
+HMV{5c1b82e9f403d7a86b2914c03e87d19f}
 ```
 
 Its SHA-256 is
@@ -433,8 +433,8 @@ evidence is stored in the package under `loot/`.
 
 | Tier | Flag | Raw file |
 |------|------|----------|
-| User | `HMV{HMV{7e3a91c4b2d840f6a1e582c39d04b6a8}}` | `/home/clara/user.txt` |
-| Root | `HMV{HMV{5c1b82e9f403d7a86b2914c03e87d19f}}` | `/root/root.txt` |
+| User | `HMV{7e3a91c4b2d840f6a1e582c39d04b6a8}` | `/home/clara/user.txt` |
+| Root | `HMV{5c1b82e9f403d7a86b2914c03e87d19f}` | `/root/root.txt` |
 
 Both files are 38 bytes including the trailing LF.
 
