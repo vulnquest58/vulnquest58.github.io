@@ -1145,6 +1145,11 @@ permalink: /ctf/platforms/hackmyvm/
     <div class="mc-right"><span class="mc-diff medium">Medium</span><a href="{{ '/ctf/writeups/hackmyvm/discover/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
   <div class="machine-card" data-os="linux" data-diff="medium">
+    <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Discuss</h4><span class="mc-ip">DHCP</span></div></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by Sublarge - authkey leak, Discuz! export/import race and plugin LFI, weekly cron rsync root</span></div>
+    <div class="mc-right"><span class="mc-diff medium">Medium</span><a href="{{ '/ctf/writeups/hackmyvm/discuss/' | relative_url }}" class="mc-btn">Writeup →</a></div>
+  </div>
+  <div class="machine-card" data-os="linux" data-diff="medium">
     <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">easypwn</h4><span class="mc-ip">DHCP</span></div></div>
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by D1ngTom - Initial foothold &amp; local privilege escalation</span></div>
     <div class="mc-right"><span class="mc-diff medium">Medium</span><a href="{{ '/ctf/writeups/hackmyvm/easypwn/' | relative_url }}" class="mc-btn">Writeup →</a></div>
