@@ -14,7 +14,7 @@ os: Linux
 <div class="hmv-info-card">
   <div class="hmv-card-header">
     <div class="hmv-header-left">
-      <img src="https://vulnquest58.github.io/assets/images/logo.png" alt="Zon" class="hmv-avatar-glow" />
+      <img src="{{ '/assets/images/machines/zon.png' | relative_url }}" alt="Zon" class="hmv-avatar-glow" onerror="this.onerror=null;this.src='{{ '/assets/images/logo.png' | relative_url }}';" />
       <div>
         <h3 class="hmv-machine-title">Zon</h3>
         <span style="font-size: 0.85rem; color: var(--text-secondary);">Linux</span>

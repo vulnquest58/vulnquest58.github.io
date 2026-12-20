@@ -14,7 +14,7 @@ os: Linux
 <div class="hmv-info-card">
   <div class="hmv-card-header">
     <div class="htb-header-left">
-      <img src="https://vulnquest58.github.io/assets/images/logo.png" alt="Chromatica" class="hmv-avatar-glow" />
+      <img src="{{ '/assets/images/machines/chromatica.png' | relative_url }}" alt="Chromatica" class="hmv-avatar-glow" onerror="this.onerror=null;this.src='{{ '/assets/images/logo.png' | relative_url }}';" />
       <div>
         <h3 class="hmv-machine-title">Chromatica</h3>
         <span style="font-size: 0.85rem; color: var(--text-secondary);">Linux</span>
