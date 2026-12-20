@@ -442,7 +442,7 @@ and a 60-byte normalized file containing the token plus LF.
 The matching public key is already installed in `/root/.ssh/authorized_keys`
 (394 bytes, one line, `0600`, baseline and untouched). The private key is
 protected by a short, theme-related passphrase. Rather than a full rockyou run,
-the solver tests a small 45-entry Halloween-themed candidate list with
+the solver tests a small 45-entry themed candidate list with
 `ssh-keygen` inside the `frankenstein` context:
 
 ```bash
