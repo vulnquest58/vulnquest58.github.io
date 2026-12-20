@@ -519,6 +519,11 @@ permalink: /ctf/platforms/hackmyvm/
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by anonmahaa - Initial foothold &amp; local privilege escalation</span></div>
     <div class="mc-right"><span class="mc-diff easy">Easy</span><a href="{{ '/ctf/writeups/hackmyvm/lazzycorp/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
+  <div class="machine-card" data-os="linux" data-diff="easy">
+    <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Ledger</h4><span class="mc-ip">DHCP</span></div></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by noneofyour - Initial foothold &amp; local privilege escalation</span></div>
+    <div class="mc-right"><span class="mc-diff easy">Easy</span><a href="{{ '/ctf/writeups/hackmyvm/ledger/' | relative_url }}" class="mc-btn">Writeup →</a></div>
+  </div>
   <div class="machine-card" data-os="windows" data-diff="easy">
     <div class="mc-left"><span class="mc-os windows">🪟</span><div><h4 class="mc-name">Liar</h4><span class="mc-ip">DHCP</span></div></div>
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by sml - Initial foothold &amp; local privilege escalation</span></div>
