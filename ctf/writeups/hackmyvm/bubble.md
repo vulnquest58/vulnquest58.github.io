@@ -10,6 +10,8 @@ os: Linux
 date: 2026-06-26
 ---
 
+<img src="https://vulnquest58.github.io/assets/images/logo.png" alt="bubble" class="hmv-avatar-glow" />
+
 ## ðŸ–¥ï¸ Challenge / Machine Info
 * **Platform**: hackmyvm
 * **Name / Title**: bubble

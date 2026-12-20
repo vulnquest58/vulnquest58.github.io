@@ -14,7 +14,7 @@ os: Linux
 <div class="hmv-info-card">
   <div class="hmv-card-header">
     <div class="hmv-header-left">
-      <img src="{{ page.avatar_url | default: ('/assets/images/machines/' | append: page.machine_name | downcase | replace: ' ', '-' | replace: '_', '-' | append: '.png') | relative_url }}" alt="VMessage" class="hmv-avatar-glow" onerror="this.src='{{ '/assets/images/logo.png' | relative_url }}';" />
+      <img src="https://vulnquest58.github.io/assets/images/logo.png" alt="VMessage" class="hmv-avatar-glow" />
       <div>
         <h3 class="hmv-machine-title">VMessage</h3>
         <span style="font-size: 0.85rem; color: var(--text-secondary);">Linux</span>
