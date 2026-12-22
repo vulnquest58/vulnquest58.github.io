@@ -1075,6 +1075,11 @@ permalink: /ctf/platforms/hackmyvm/
     <div class="mc-right"><span class="mc-diff medium">Medium</span><a href="{{ '/ctf/writeups/hackmyvm/calc/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
   <div class="machine-card" data-os="linux" data-diff="medium">
+    <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Cardiolink</h4><span class="mc-ip">DHCP</span></div></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by 1carus - Anonymous MQTT leak, role mass assignment, telemetry RCE &amp; OTA tar traversal</span></div>
+    <div class="mc-right"><span class="mc-diff medium">Medium</span><a href="{{ '/ctf/writeups/hackmyvm/cardiolink/' | relative_url }}" class="mc-btn">Writeup →</a></div>
+  </div>
+  <div class="machine-card" data-os="linux" data-diff="medium">
     <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Casino</h4><span class="mc-ip">DHCP</span></div></div>
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by 0xH3rshel - Initial foothold &amp; local privilege escalation</span></div>
     <div class="mc-right"><span class="mc-diff medium">Medium</span><a href="{{ '/ctf/writeups/hackmyvm/casino/' | relative_url }}" class="mc-btn">Writeup →</a></div>
