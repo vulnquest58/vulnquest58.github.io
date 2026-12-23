@@ -1716,7 +1716,7 @@ permalink: /ctf/platforms/hackmyvm/
   </div>
   <div class="machine-card" data-os="windows" data-diff="hard">
     <div class="mc-left"><span class="mc-os windows">🪟</span><div><h4 class="mc-name">DC04</h4><span class="mc-ip">DHCP</span></div></div>
-    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by josemlwdf - Initial foothold &amp; local privilege escalation</span></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by josemlwdf - Heartbeat NTLMv2 capture, expired-account rotation, krbtgt recovery &amp; DCSync</span></div>
     <div class="mc-right"><span class="mc-diff hard">Hard</span><a href="{{ '/ctf/writeups/hackmyvm/dc04/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
   <div class="machine-card" data-os="linux" data-diff="hard">
