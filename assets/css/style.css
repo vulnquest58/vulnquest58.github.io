@@ -1409,6 +1409,112 @@ tr:hover {
   transform: translateY(-1px);
 }
 
+/* === ORIGINAL MACHINE CARDS & INFO PAGES === */
+.mc-logo {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  object-fit: contain;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 3px;
+}
+.mc-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.mc-btn-download {
+  background: linear-gradient(135deg, #00d9ff, #00ff66);
+  color: #061015;
+  border-color: transparent;
+}
+.mc-btn-download:hover {
+  background: linear-gradient(135deg, #00d9ff, #00ff66);
+  color: #061015;
+  filter: brightness(1.08);
+  box-shadow: 0 4px 16px rgba(0, 217, 255, 0.2);
+}
+.vq-catalog-intro {
+  color: var(--text-secondary);
+  max-width: 820px;
+  margin-bottom: var(--spacing-md);
+  line-height: 1.65;
+}
+.vq-machine-page {
+  margin-bottom: var(--spacing-xl);
+}
+.vq-machine-hero {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-sm);
+}
+.vq-machine-logo {
+  width: 144px;
+  height: 144px;
+  flex-shrink: 0;
+  object-fit: contain;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 12px;
+}
+.vq-machine-hero-text {
+  min-width: 0;
+}
+.vq-machine-kicker {
+  display: block;
+  color: var(--accent-primary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.vq-machine-hero-text p {
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin: 10px 0 16px;
+}
+.vq-machine-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.vq-machine-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+@media (max-width: 768px) {
+  .mc-left {
+    min-width: 0;
+    width: 100%;
+  }
+  .mc-actions {
+    justify-content: flex-start;
+  }
+  .vq-machine-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: var(--spacing-md);
+  }
+  .vq-machine-logo {
+    width: 112px;
+    height: 112px;
+  }
+}
+
 /* === CHALLENGE CARDS LISTS & CARDS === */
 .challenge-cards-list {
   display: flex;
