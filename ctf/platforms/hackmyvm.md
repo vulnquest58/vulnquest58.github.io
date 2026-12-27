@@ -714,6 +714,11 @@ permalink: /ctf/platforms/hackmyvm/
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by eMVee - Initial foothold &amp; local privilege escalation</span></div>
     <div class="mc-right"><span class="mc-diff easy">Easy</span><a href="{{ '/ctf/writeups/hackmyvm/savesanta/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
+  <div class="machine-card" data-os="linux" data-diff="easy">
+    <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Secretsanta</h4><span class="mc-ip">DHCP</span></div></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by eMVee - Simulated admin-bot cookie theft via stored script &amp; admin-dashboard Jinja SSTI to root</span></div>
+    <div class="mc-right"><span class="mc-diff easy">Easy</span><a href="{{ '/ctf/writeups/hackmyvm/secretsanta/' | relative_url }}" class="mc-btn">Writeup →</a></div>
+  </div>
   <div class="machine-card" data-os="windows" data-diff="easy">
     <div class="mc-left"><span class="mc-os windows">🪟</span><div><h4 class="mc-name">Simple</h4><span class="mc-ip">DHCP</span></div></div>
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by GatoGamer - Initial foothold &amp; local privilege escalation</span></div>
