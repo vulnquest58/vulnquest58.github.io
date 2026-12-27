@@ -1895,6 +1895,11 @@ permalink: /ctf/platforms/hackmyvm/
     <div class="mc-right"><span class="mc-diff hard">Hard</span><a href="{{ '/ctf/writeups/hackmyvm/rsscross/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
   <div class="machine-card" data-os="linux" data-diff="hard">
+    <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Sealbox</h4><span class="mc-ip">DHCP</span></div></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by mavericks - Hidden rsync, SMTP XOR credential, port knocking &amp; D-Bus root file write</span></div>
+    <div class="mc-right"><span class="mc-diff hard">Hard</span><a href="{{ '/ctf/writeups/hackmyvm/sealbox/' | relative_url }}" class="mc-btn">Writeup →</a></div>
+  </div>
+  <div class="machine-card" data-os="linux" data-diff="hard">
     <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Sieste</h4><span class="mc-ip">DHCP</span></div></div>
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by eMVee - SSRF to gopher admin provisioning, dashboard command injection, PTY key extraction &amp; user_sync root payload</span></div>
     <div class="mc-right"><span class="mc-diff hard">Hard</span><a href="{{ '/ctf/writeups/hackmyvm/sieste/' | relative_url }}" class="mc-btn">Writeup →</a></div>
