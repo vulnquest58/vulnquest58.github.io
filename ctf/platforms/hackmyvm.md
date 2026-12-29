@@ -1570,6 +1570,11 @@ permalink: /ctf/platforms/hackmyvm/
     <div class="mc-right"><span class="mc-diff medium">Medium</span><a href="{{ '/ctf/writeups/hackmyvm/sedem/' | relative_url }}" class="mc-btn">Writeup →</a></div>
   </div>
   <div class="machine-card" data-os="linux" data-diff="medium">
+    <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Serial</h4><span class="mc-ip">DHCP</span></div></div>
+    <div class="mc-mid"><span class="mc-tech">HackMyVM machine by Shalopai - Stored XSS admin-cookie theft, Java deserialization RCE &amp; SUID PATH hijack</span></div>
+    <div class="mc-right"><span class="mc-diff medium">Medium</span><a href="{{ '/ctf/writeups/hackmyvm/serial/' | relative_url }}" class="mc-btn">Writeup →</a></div>
+  </div>
+  <div class="machine-card" data-os="linux" data-diff="medium">
     <div class="mc-left"><span class="mc-os linux">🐧</span><div><h4 class="mc-name">Shemhamphorash</h4><span class="mc-ip">DHCP</span></div></div>
     <div class="mc-mid"><span class="mc-tech">HackMyVM machine by InfayerTS - Initial foothold &amp; local privilege escalation</span></div>
     <div class="mc-right"><span class="mc-diff medium">Medium</span><a href="{{ '/ctf/writeups/hackmyvm/shemhamphorash/' | relative_url }}" class="mc-btn">Writeup →</a></div>
