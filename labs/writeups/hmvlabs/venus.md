@@ -19,7 +19,7 @@ os: "Linux"
 | Port | `5000` |
 | Initial account | `hacker` / `havefun!` |
 | Assessment type | Authorized CTF laboratory assessment |
-| Visible flags | 50/50 submitted |
+| Visible flags | 50/50 submitted and accepted (full inventory below) |
 | Hidden flags | 8/17 slots submitted and accepted (all discovered) |
 | Remaining hidden slots | `0xD`, `0xF`, `0xL`, `0xN`, `0xO`, `0xP`, `0xU`, `0xV`, `0xY` |
 | Root shell | Not obtained |
@@ -32,7 +32,8 @@ os: "Linux"
 ## 🧭 Executive Summary
 
 Venus is a 50-stage Linux laboratory with an additional hidden-flag layer.
-The visible stage chain was completed, but the hidden layer remains partial.
+The visible stage chain was completed and all 50 visible flags were accepted;
+their full inventory is recorded below. The hidden layer remains partial.
 Eight hidden flags were recovered from group-readable files, web-service
 behavior, MySQL data, home-directory history, and a shared SSH key. All eight
 were submitted and are marked complete on the HMV portal (8/17 hidden slots;
@@ -54,6 +55,65 @@ password, or key path was found.
 - Initial user: `hacker`
 - Initial password: `havefun!`
 - Iris/violin SSH key: `/pwned/iris/.ssh/id_rsa` (also valid for `violin`)
+
+## ✅ Visible Flag Inventory
+
+All 50 visible stage flags were submitted and accepted (`50/50`). Each flag
+was read from the `flagz.txt` file of the corresponding account after pivoting
+from the initial `hacker` account through the stage chain.
+
+| # | Account | Visible flag |
+|---:|---|---|
+| 1 | `sophia` | `8===LUzzNuv8NB59iztWUIQS===D~~` |
+| 2 | `angela` | `8===SjMYBmMh4bk49TKq7PM8===D~~` |
+| 3 | `emma` | `8===0daqdDlmd9XogkiHu4yq===D~~` |
+| 4 | `mia` | `8===FBMdY8hel2VMA3BaYJin===D~~` |
+| 5 | `camila` | `8===iDIi5sm1mDuqGmU5Psx6===D~~` |
+| 6 | `luna` | `8===KCO34FpIq3nBmHbyZvFh===D~~` |
+| 7 | `eleanor` | `8===Iq5vbyiQl4ipNrLDArjD===D~~` |
+| 8 | `victoria` | `8===NWyTFi9LLqVsZ4OnuZYN===D~~` |
+| 9 | `isla` | `8===ZyZqc1suvGe4QlkZHFlq===D~~` |
+| 10 | `violet` | `8===LzErk0qFPYJj16mNnnYZ===D~~` |
+| 11 | `lucy` | `8===AdCJ4wl8pmbhi770Xbd3===D~~` |
+| 12 | `elena` | `8===st1pTdqEQ0bvrJfWGwLA===D~~` |
+| 13 | `alice` | `8===Qj4NNWp8LOC96S9Rtgrk===D~~` |
+| 14 | `anna` | `8===5Y3DhT66fa6Da8RpLKG0===D~~` |
+| 15 | `natalia` | `8===JWHa1GQq1AYrBWNXEJrH===D~~` |
+| 16 | `eva` | `8===22cqk3iGkGYVqnYrHiof===D~~` |
+| 17 | `clara` | `8===EJWmHDEQeEN1vIR7NYiH===D~~` |
+| 18 | `frida` | `8===Ikg2qj8KT2bGJtWvR6hC===D~~` |
+| 19 | `eliza` | `8===zwWIPyDf2ozwVhCTxm1I===D~~` |
+| 20 | `iris` | `8===ClrdWOqlZ1vL61zSk9Va===D~~` |
+| 21 | `eloise` | `8===57CzBLKaEq2N8YBFRu31===D~~` |
+| 22 | `lucia` | `8===5Sr2pqeVTmn8RaaPmTPE===D~~` |
+| 23 | `isabel` | `8===Md2CU83GtVfouhm9U0AS===D~~` |
+| 24 | `freya` | `8===m1rRSv2pdm3sBGmgidul===D~~` |
+| 25 | `alexa` | `8===12ALP3eLlJ1GrTBxwJQM===D~~` |
+| 26 | `ariel` | `8===lqTeJ1msxhNjNJCptxmZ===D~~` |
+| 27 | `lola` | `8===TMYRw853hx8yKRocFMgM===D~~` |
+| 28 | `celeste` | `8===TrdsvMy99slFZtd4Cy4Q===D~~` |
+| 29 | `nina` | `8===VwICIymoA1DczWJau1sG===D~~` |
+| 30 | `kira` | `8===rJun2WyeuGIvabWQvJko===D~~` |
+| 31 | `veronica` | `8===iSSeKzoDXsKy8WPuqNPg===D~~` |
+| 32 | `lana` | `8===um3Hno2AsjFjuLWsfmDj===D~~` |
+| 33 | `noa` | `8===HUNGevKdeKwcCvJru1CC===D~~` |
+| 34 | `maia` | `8===nu8IDScKFAXVcnFutKtG===D~~` |
+| 35 | `gloria` | `8===RZIkEtaEp18tLslTopJj===D~~` |
+| 36 | `alora` | `8===NSe78N2lM7IbvHzvrC0G===D~~` |
+| 37 | `julie` | `8===Iwe1QpxTcx0A8Uusqjfe===D~~` |
+| 38 | `irene` | `8===c9hgLkLGzsNw7mB3VEr4===D~~` |
+| 39 | `adela` | `8===86XGXQefUeV2eEdrUzxx===D~~` |
+| 40 | `sky` | `8===8T2IE4fNIvbs8sh1lnew===D~~` |
+| 41 | `sarah` | `8===nLCR949OMr4pLhMepKCM===D~~` |
+| 42 | `mercy` | `8===pBpnZCBSELaY0xQJ8YAY===D~~` |
+| 43 | `paula` | `8===2pwlvMk65rw81lymKLJE===D~~` |
+| 44 | `karla` | `8===SARQC95X3AWK9K4BBTMJ===D~~` |
+| 45 | `denise` | `8===uMXbjLdQde2iQFoWc8zf===D~~` |
+| 46 | `zora` | `8===hhp0gFTIaedSX3faXDqP===D~~` |
+| 47 | `belen` | `8===FzDIkqJtVgyQYfRVGH1r===D~~` |
+| 48 | `leona` | `8===jObs3nfIJG4dDtxhWuKg===D~~` |
+| 49 | `ava` | `8===7XsGiUHUZNouh6K6CyY2===D~~` |
+| 50 | `maria` | `8===ZLNu1CHYSYf0PvkK2iqS===D~~` |
 
 ## 🏴 Hidden Flag Inventory
 
