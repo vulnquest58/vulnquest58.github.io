@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Hades - HMVLabs Chapter 2 Writeup"
-subtitle: "A 50-stage Debian 13 privilege-escalation laboratory with an 11-slot hidden-flag layer: 50/50 visible flags and 8/11 hidden slots recovered."
+subtitle: "A 50-stage Debian 13 privilege-escalation laboratory with an 11-slot hidden-flag layer: 50/50 visible flags and 8/11 hidden slots submitted and accepted."
 permalink: /labs/writeups/hmvlabs/hades/
 platform: "HackMyVM Labs"
 machine_name: "Hades"
@@ -21,10 +21,14 @@ os: "Debian 13 (trixie)"
 | Operating system | Debian 13 (trixie), Linux kernel 6.12 |
 | Assessment type | Authorized CTF laboratory assessment |
 | Visible flags | 50/50 submitted |
-| Hidden flags | 8/11 slots submitted |
+| Hidden flags | 8/11 slots submitted and accepted (all discovered) |
 | Remaining hidden slots | `[0xD]`, `[0xO]`, `[0xY]` |
 | Root shell | Not obtained |
 | Primary evidence | `[private evidence archive]` |
+
+> Hidden-flag status was re-verified against the authenticated HMV portal on
+> 2026-12-30: all eight discovered slots are complete and no discovered hidden
+> flag remains unsubmitted.
 
 ## 🧭 Executive Summary
 
@@ -34,15 +38,16 @@ stage exposing the next credential or flag through a deliberately vulnerable
 helper, weak configuration, credential reuse, or data-analysis challenge.
 
 All 50 visible flags were recovered and submitted. The hidden-flag layer was
-also enumerated: the HMV portal exposes 11 hidden slots and 8 are complete,
-including both duplicate `[0xI]` slots. Three hidden slots remain outstanding:
-`[0xD]`, `[0xO]`, and `[0xY]`. The strongest known candidate carriers are
+also enumerated: the HMV portal exposes 11 hidden slots and 8 are submitted
+and marked complete, including both duplicate `[0xI]` slots. Three hidden
+slots remain unresolved: `[0xD]`, `[0xO]`, and `[0xY]`. The strongest known
+candidate carriers are
 `/etc/gss/terminator` (`0640 root:maritrini`), the protected Gemini content
 directory, and the unreadable executor/root paths. No root shell was obtained
 during this assessment. The remaining work requires a new privilege boundary,
 not additional flag-pattern searching.
 
-**Overall result:** 50/50 visible flags, 8/11 hidden slots, no root access.
+**Overall result:** 50/50 visible flags, 8/11 hidden slots submitted and accepted, no root access.
 
 ## 🧠 Attack Chain
 
@@ -122,7 +127,9 @@ numbered stage.
 ## 🏴 Hidden Flag Inventory
 
 The official HMV portal displays 11 hidden slots, including two `[0xI]`
-slots. Eight slots are complete; three remain.
+slots. Eight slots are submitted and marked complete on the portal; three
+remain unresolved. Every discovered hidden flag is recorded below and is
+accepted on the platform.
 
 | Slot | Status | Value / carrier |
 | --- | --- | --- |
@@ -253,7 +260,7 @@ Later stages move beyond Linux privilege escalation into evidence analysis:
 
 ## ⚠️ Current Limitations
 
-- Three hidden slots remain incomplete.
+- Three hidden slots remain unresolved.
 - The `maritrini`, `gemini`, and `executor` accounts were not compromised.
 - No root shell was obtained.
 - The official HMV portal exposes only hidden-slot labels and completion
@@ -286,6 +293,6 @@ following hardening priorities:
 - [HackMyVM platform](https://hackmyvm.eu)
 
 *Assessment and documentation by vulnquest58. Status: partial; 50/50 visible
-flags and 8/11 hidden slots.*
+flags and 8/11 hidden slots submitted and accepted.*
 
 - Source writeup and evidence notes: private repository (available on request)

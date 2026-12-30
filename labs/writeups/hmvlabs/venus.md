@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Venus - HMVLabs Chapter 3 Writeup"
-subtitle: "A 50-stage Linux laboratory with an additional hidden-flag layer: all 50 visible flags and 8 hidden flags recovered without root access."
+subtitle: "A 50-stage Linux laboratory with an additional hidden-flag layer: all 50 visible flags submitted and 8/17 hidden slots submitted and accepted without root access."
 permalink: /labs/writeups/hmvlabs/venus/
 platform: "HackMyVM Labs"
 machine_name: "Venus"
@@ -20,17 +20,23 @@ os: "Linux"
 | Initial account | `hacker` / `havefun!` |
 | Assessment type | Authorized CTF laboratory assessment |
 | Visible flags | 50/50 submitted |
-| Hidden flags | 8 found |
+| Hidden flags | 8/17 slots submitted and accepted (all discovered) |
 | Remaining hidden slots | `0xD`, `0xF`, `0xL`, `0xN`, `0xO`, `0xP`, `0xU`, `0xV`, `0xY` |
 | Root shell | Not obtained |
 | Primary evidence | `[private evidence archive]` |
+
+> Hidden-flag status was re-verified against the authenticated HMV portal on
+> 2026-12-30: all eight discovered slots are complete and no discovered hidden
+> flag remains unsubmitted.
 
 ## 🧭 Executive Summary
 
 Venus is a 50-stage Linux laboratory with an additional hidden-flag layer.
 The visible stage chain was completed, but the hidden layer remains partial.
 Eight hidden flags were recovered from group-readable files, web-service
-behavior, MySQL data, home-directory history, and a shared SSH key.
+behavior, MySQL data, home-directory history, and a shared SSH key. All eight
+were submitted and are marked complete on the HMV portal (8/17 hidden slots;
+re-verified 2026-12-30).
 
 The most important structural finding is that `/pwned` contains 50 stage
 users plus `hacker`, `executor`, and `violin`. The intended privilege
@@ -39,7 +45,7 @@ boundary for several unresolved paths is `/pwned/executor`, which was
 dropped to uid `1001 (executor)`. No usable executor password, group
 password, or key path was found.
 
-**Overall result:** 50/50 visible flags, 8 hidden flags, no root access.
+**Overall result:** 50/50 visible flags, 8/17 hidden slots accepted, no root access.
 
 ## 🔑 Access
 
@@ -50,6 +56,9 @@ password, or key path was found.
 - Iris/violin SSH key: `/pwned/iris/.ssh/id_rsa` (also valid for `violin`)
 
 ## 🏴 Hidden Flag Inventory
+
+All eight discovered hidden flags below were submitted and are marked complete
+on the HMV portal (verified 2026-12-30).
 
 | Slot | Value | Carrier |
 | --- | --- | --- |
@@ -129,6 +138,6 @@ or group transition was not recovered.
 - [HackMyVM platform](https://hackmyvm.eu)
 
 *Assessment and documentation by vulnquest58. Status: partial; 50/50 visible
-flags and 8 hidden flags.*
+flags and 8/17 hidden slots, with every discovered flag submitted and accepted.*
 
 - Source writeup and evidence notes: private repository (available on request)
