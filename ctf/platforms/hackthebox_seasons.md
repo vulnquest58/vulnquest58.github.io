@@ -16,6 +16,33 @@ platform: HackTheBox
 <div class="seasons-list-container">
 
 <div class="season-expandable-card" style="margin-bottom: var(--spacing-lg);">
+  <div class="season-banner-card" onclick="toggleSeason('12')" style="cursor: pointer; position: relative; border-radius: var(--border-radius-lg); overflow: hidden; border: 1px solid var(--border-color); height: 180px; background-image: url('{{ '/assets/images/seasons/season-12.png' | relative_url }}'); background-size: cover; background-position: center; transition: all var(--transition-normal);">
+    <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(15,23,42,0.95) 0%, rgba(15,23,42,0.3) 60%, rgba(15,23,42,0.1) 100%); display: flex; flex-direction: column; justify-content: flex-end; padding: var(--spacing-lg);">
+      <h3 style="margin: 0; color: #fff; font-size: 1.5rem; text-shadow: 0 2px 4px rgba(0,0,0,0.8);">Season 12: Special Season: Aero</h3>
+      <p style="margin: 0; color: rgba(255,255,255,0.8); font-size: 0.9rem; text-shadow: 0 1px 2px rgba(0,0,0,0.8);">Sep - Nov 2026</p>
+    </div>
+  </div>
+  <div id="season-list-12" class="season-machines-drawer" style="display: none; background: var(--bg-card); border: 1px solid var(--border-color); border-top: none; border-radius: 0 0 var(--border-radius-lg) var(--border-radius-lg); padding: var(--spacing-md);">
+    <div style="display: grid; grid-template-columns: 1fr; gap: var(--spacing-xs);">
+      <div class="machine-card" data-os="linux" data-diff="medium" style="margin-bottom: 8px;">
+        <div class="mc-left">
+          <img src="{{ '/assets/images/machines/layover.png' | relative_url }}" alt="Layover" onerror="this.style.display='none';" style="width: 32px; height: 32px; border-radius: var(--border-radius-sm); object-fit: cover; border: 1px solid var(--border-color); margin-right: 8px;" />
+          <span class="mc-os linux" style="font-size: 0.9rem;">🐧</span>
+          <div>
+            <h4 class="mc-name" style="font-size: 0.9rem; margin: 0;">Layover</h4>
+            <span class="mc-ip" style="font-size: 0.7rem; color: var(--text-muted);">10.10.11.x</span>
+          </div>
+        </div>
+        <div class="mc-right">
+          <span class="mc-diff medium" style="font-size: 0.7rem; padding: 1px 5px;">Medium</span>
+          <a href="{{ '/ctf/writeups/hackthebox/layover/' | relative_url }}" class="mc-btn" style="font-size: 0.75rem; padding: 3px 8px;">Writeup →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="season-expandable-card" style="margin-bottom: var(--spacing-lg);">
   <div class="season-banner-card" onclick="toggleSeason('11')" style="cursor: pointer; position: relative; border-radius: var(--border-radius-lg); overflow: hidden; border: 1px solid var(--border-color); height: 180px; background-image: url('{{ '/assets/images/seasons/season-11.png' | relative_url }}'); background-size: cover; background-position: center; transition: all var(--transition-normal);">
     <div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(15,23,42,0.95) 0%, rgba(15,23,42,0.3) 60%, rgba(15,23,42,0.1) 100%); display: flex; flex-direction: column; justify-content: flex-end; padding: var(--spacing-lg);">
       <h3 style="margin: 0; color: #fff; font-size: 1.5rem; text-shadow: 0 2px 4px rgba(0,0,0,0.8);">Season 11: Season of the Punk</h3>
